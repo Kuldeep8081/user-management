@@ -120,8 +120,3 @@ The app uses the local api wrapper at src/api.ts. Check that file to see whether
 - This README is minimal. Add CI, testing, environment, and deployment instructions as you expand the app.
 - Keep src/types.ts and src/api.ts in sync with any backend contract changes.
 
-### Contributing
-- Create feature branches, open PRs, run lint/tests before merging.
-
-### License
-Add your license file (LICENSE) and mention it here.
