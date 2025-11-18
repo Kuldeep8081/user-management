@@ -71,3 +71,57 @@ export default defineConfig([
   },
 ])
 ```
+
+## Project README — usage & structure
+
+This project is a small User Management app built with React, TypeScript and Vite.
+
+### Requirements
+- Node.js 18+ (recommended)
+- npm or yarn
+
+### Install
+Windows (PowerShell / CMD):
+```bash
+npm install
+```
+
+### Run (development)
+```bash
+npm run dev
+```
+
+### Build
+```bash
+npm run build
+npm run preview
+```
+
+### Common scripts
+- npm run dev — start dev server (Vite)
+- npm run build — production build
+- npm run preview — preview the production build locally
+- npm run lint — run ESLint (if configured)
+- npm run test — run tests (if configured)
+
+### Project structure (relevant)
+- src/
+  - api.ts — fetch/delete user helpers used by pages
+  - pages/
+    - Home.tsx — users list, delete, links to create/edit/view
+    - Create/Edit/User pages — CRUD views (if present)
+  - types.ts — shared TypeScript types (User, etc.)
+  - App.tsx, main.tsx — router + bootstrapping
+
+### API
+The app uses the local api wrapper at src/api.ts. Check that file to see whether it calls a real backend or simulates responses. Update base URL or adapter there for your backend.
+
+### Notes
+- This README is minimal. Add CI, testing, environment, and deployment instructions as you expand the app.
+- Keep src/types.ts and src/api.ts in sync with any backend contract changes.
+
+### Contributing
+- Create feature branches, open PRs, run lint/tests before merging.
+
+### License
+Add your license file (LICENSE) and mention it here.
