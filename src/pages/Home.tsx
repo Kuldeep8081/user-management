@@ -25,7 +25,7 @@ const Home: React.FC = () => {
     if (window.confirm("Are you sure you want to delete this user?")) {
       try {
         await deleteUser(id);
-
+        // Optimistically remove from UI
         setUsers(users.filter((user) => user.id !== id));
         alert("User deleted successfully (simulated)");
       } catch (err) {
@@ -51,6 +51,7 @@ const Home: React.FC = () => {
             <p>📩 Email: {user.email}</p>
             <p>📞Phone: {user.phone}</p>
             <div style={{ marginTop: "15px" }}>
+              {/* Links to Detailed View and Edit View  */}
               <Link to={`/user/${user.id}`} className="btn btn-primary" style={{ marginRight: "10px" }}>View</Link>
               <Link to={`/edit/${user.id}`} className="btn btn-edit">Edit</Link> 
               <button onClick={() => handleDelete(user.id)} className="btn btn-danger">Delete</button>
